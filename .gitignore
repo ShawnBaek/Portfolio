@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Node (for SwiftUI-For-Web vendored lib)
+node_modules/
+
+# Environment
+.env*
+
+# Build artifacts
+dist/
+build/

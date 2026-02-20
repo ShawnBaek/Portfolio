@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shawn Baek — CTO & Senior iOS/Swift Engineer</title>
+  <meta name="description" content="Engineering leader with 14+ years building Apple platform products. CTO, iOS/Swift frameworks, performance tuning.">
+  <link rel="stylesheet" href="./lib/swiftui-for-web/styles/index.css">
+  <style>
+    :root {
+      --portfolio-bg: #FFFFFF;
+      --portfolio-text: #1D1D1F;
+      --portfolio-secondary: #6E6E73;
+      --portfolio-accent: #0071E3;
+      --portfolio-card-bg: #F5F5F7;
+      --portfolio-divider: #D2D2D7;
+      --portfolio-font: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --portfolio-bg: #000000;
+        --portfolio-text: #F5F5F7;
+        --portfolio-secondary: #A1A1A6;
+        --portfolio-accent: #2997FF;
+        --portfolio-card-bg: #1D1D1F;
+        --portfolio-divider: #424245;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--portfolio-font);
+      background: var(--portfolio-bg);
+      color: var(--portfolio-text);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: var(--portfolio-accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
