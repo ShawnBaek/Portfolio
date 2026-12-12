@@ -4,7 +4,7 @@ Auto-generated from all feature plans. Last updated: 2026-02-18
 
 ## Active Technologies
 
-- JavaScript (ES Modules) for portfolio site; Markdown for READMEs/CV + SwiftUI-For-Web v1.1.0-beta (candidate's own library — zero external deps) (001-polish-portfolio)
+- JavaScript (ES Modules) for portfolio site; Markdown for READMEs/CV + SwiftUI-For-Web v0.1.0 (candidate's own library — zero external deps) (001-polish-portfolio)
 
 ## Project Structure
 
